@@ -2,6 +2,7 @@ import Cabecalho from '../components/Cabecalho';
 import Hero from '../components/hero';
 import ProblemSection from '../components/ProblemSection';
 import AgentSection from '../components/AgentSection';
+import HowItWorksSection from '../components/HowItWorksSection';
 
 function LandingPage() {
   return (
@@ -44,6 +45,7 @@ function LandingPage() {
 
       <ProblemSection />
       <AgentSection />
+      <HowItWorksSection />
     </>
   );
 }
