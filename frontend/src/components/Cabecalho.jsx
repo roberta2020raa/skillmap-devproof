@@ -1,6 +1,7 @@
 import Marca from './Marca';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router';
 
 const links = [
   { href: '#problema', label: 'O problema' },
@@ -105,12 +106,13 @@ function Cabecalho() {
             ))}
           </ul>
         </nav>
-        <button
-          type="button"
-          className="bg-primaria text-fundo px-8 py-3 lg:py-2 rounded-xl font-normal text-base cursor-pointer hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primaria focus-visible:ring-offset-4 focus-visible:ring-offset-fundo transition-all duration-200"
+        <Link
+          to="/login"
+          onClick={closeMenu}
+          className="bg-primaria text-fundo text-center px-8 py-3 lg:py-2 rounded-xl font-normal text-base cursor-pointer hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primaria focus-visible:ring-offset-4 focus-visible:ring-offset-fundo transition-all duration-200"
         >
           Iniciar minha análise
-        </button>
+        </Link>
       </div>
     </header>
   );
