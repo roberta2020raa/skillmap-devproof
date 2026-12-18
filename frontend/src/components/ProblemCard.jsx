@@ -7,7 +7,7 @@ function ProblemCard({ Icon, titulo, descricao }) {
         </div>
       )}
       <h3 className="text-base md:text-lg font-bold text-black leading-tight">{titulo}</h3>
-      <p className="text-sm md:text-base font-normal text-[#64748B] mt-2 leading-relaxed">
+      <p className="text-sm md:text-base font-normal text-muted mt-2 leading-relaxed">
         {descricao}
       </p>
     </article>

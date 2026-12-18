@@ -1,40 +1,44 @@
 import StepCard from './StepCard';
-import Badge from './badge';
+import Badge from './Badge';
 
 const steps = [
   {
     number: 1,
-    titulo: 'Informe seu objetivo',
-    descricao: 'Descreva em linguagem natural onde você quer chegar profissionalmente.',
+    titulo: 'Configure seu perfil',
+    descricao:
+      'Futuramente, você poderá entrar com o Google e informar seu objetivo profissional e seu perfil público do GitHub.',
   },
   {
     number: 2,
-    titulo: 'Conecte seu GitHub',
-    descricao: 'Informe seu perfil público. Só repositórios públicos são analisados.',
+    titulo: 'Mapeie suas competências',
+    descricao:
+      'O SkillMap identifica os conhecimentos necessários para alcançar seu objetivo profissional.',
   },
   {
     number: 3,
-    titulo: 'Os agentes trabalham',
-    descricao: 'SkillMap mapeia competências; DevProof busca evidências nos projetos.',
+    titulo: 'Comprove seus conhecimentos',
+    descricao:
+      'O DevProof analisa seus repositórios públicos e identifica evidências técnicas reais.',
   },
   {
     number: 4,
-    titulo: 'Receba o diagnóstico',
-    descricao: 'Mapa de competências, lacunas, evidências e um plano de evolução realista.',
+    titulo: 'Evolua e explore oportunidades',
+    descricao:
+      'Receba seu diagnóstico, identifique lacunas e analise sua compatibilidade com vagas através do SkillRadar.',
   },
 ];
 function HowItWorksSection() {
   return (
     <section
       id="como-funciona"
-      className=" bg-gray-50 text-black px-4 py-12  md:px-8 md:py-16 xl:px-20 xl:py-20"
+      className=" bg-gray-50 text-black px-4 py-12 md:px-8 md:py-16 xl:px-20 xl:py-20"
     >
       <div>
         <h2 className="text-black text-2xl md:text-3xl xl:text-4xl font-extrabold max-w-3xl">
           Como funciona
         </h2>
-        <p className="text-sm md:text-base text-[#64748B] mt-2">
-          Da meta ao plano de evolução em quatro passos.{' '}
+        <p className="text-sm md:text-base text-muted mt-2">
+          Da meta ao plano de evolução em quatro passos.
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 md:gap-5 xl:gap-6 mt-8 ">

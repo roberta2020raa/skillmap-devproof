@@ -7,7 +7,7 @@ function AgentCard({ Icon, titulo, descricao, lista }) {
         </div>
       )}
       <h3 className="text-base md:text-lg font-bold text-black leading-tight">{titulo}</h3>
-      <p className="text-sm md:text-base font-normal text-[#64748B] mt-2 leading-snug">
+      <p className="text-sm md:text-base font-normal text-muted mt-2 leading-snug">
         {descricao}
       </p>
       <ul className="list-disc list-outside border-t border-gray-200 divide-y divide-gray-200 mt-3 text-sm">

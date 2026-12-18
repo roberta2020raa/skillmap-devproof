@@ -38,18 +38,18 @@ function ProblemSection() {
   return (
     <section
       id="problema"
-      className="min-h-screen bg-gray-50 text-black px-4 py-12  md:px-8 md:py-16 xl:px-20 xl:py-20"
+      className="bg-gray-50 text-black px-4 py-12  md:px-8 md:py-16 xl:px-20 xl:py-20"
     >
       <div>
         <h2 className="text-2xl md:text-3xl xl:text-4xl font-extrabold max-w-3xl">
           Estudar muito e ainda não saber se está pronta para o mercado
         </h2>
-        <p className=" text-sm md:text-base text-[#64748B] mt-2">
+        <p className=" text-sm md:text-base text-muted mt-2">
           Quem está começando em tecnologia costuma travar nas mesmas perguntas — e quase nunca
           encontra <span className="xl:block">uma resposta baseada no que já construiu.</span>
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 mt-8 xl:[&>*:nth-child(n+3)]:row-start-2">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8 xl:grid-cols-6 xl:[&>article]:col-span-2 xl:[&>article:nth-child(4)]:col-start-2">
         {problemas.map((problema) => (
           <ProblemCard
             key={problema.id}

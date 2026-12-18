@@ -1,51 +1,37 @@
 import Cabecalho from '../components/Cabecalho';
-import Hero from '../components/hero';
+import Hero from '../components/Hero';
 import ProblemSection from '../components/ProblemSection';
 import AgentSection from '../components/AgentSection';
 import HowItWorksSection from '../components/HowItWorksSection';
+import CtaSection from '../components/CtaSection';
+import Footer from '../components/Footer';
 
 function LandingPage() {
   return (
     <>
       <div
-        className="
-      relative
-      isolate
-      overflow-hidden
-       
-    min-h-screen
-    before:w-155
-    before:h-155
-    before:-top-55
-    before:-right-40
-    before:bg-primaria/14
-    before:rounded-full
-    before:absolute
-    before:-z-10
-    before:content-['']
-    before:pointer-events-none
-    before:border
-    before:border-fundo
-
-    after:w-130
-    after:h-130
-    after:-left-55
-    after:top-140
-    after:bg-secundaria/10
-    after:absolute
-    after:-z-10
-    after:rounded-full
-    after:pointer-events-none
-    after:content-['']
-"
+        className="relative isolate overflow-hidden
+          before:absolute before:-top-55 before:-right-40 before:-z-10 before:size-155
+          before:rounded-full before:border before:border-fundo before:bg-primaria/14 before:pointer-events-none
+          after:absolute after:top-140 after:-left-55 after:-z-10 after:size-130
+          after:rounded-full after:bg-secundaria/10 after:pointer-events-none"
       >
         <Cabecalho />
-        <Hero />
+        <main>
+          <Hero />
+          <ProblemSection />
+          <AgentSection />
+          <HowItWorksSection />
+        </main>
       </div>
-
-      <ProblemSection />
-      <AgentSection />
-      <HowItWorksSection />
+      <div className="relative isolate overflow-hidden bg-black">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute top-1/2 left-1/2 -z-10 size-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primaria/10 md:size-96 xl:size-[480px]"
+        />
+        <CtaSection />
+        <Footer />
+      </div>
     </>
   );
 }

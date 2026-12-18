@@ -5,6 +5,12 @@
   --color-primaria: #13c4c2;
   --color-secundaria: #d4a017;
   --color-texto: #ffffff;
+  --color-muted: #64748b;
+  --color-auxiliar: #a8b3c7;
+  --color-agentes: #ebf0f7;
+  --color-encontrada: #096762;
+  --color-parcial: #805600;
+  --color-ausente: #a81138;
   --font-principal: inter, sans-serif;
   --text-padrao: 16px;
 }

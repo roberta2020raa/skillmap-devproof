@@ -1,4 +1,4 @@
-import logo from '../assets/skillmap-icon.png';
+import Marca from './Marca';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 
@@ -48,12 +48,7 @@ function Cabecalho() {
 
   return (
     <header className="flex flex-wrap lg:flex-nowrap items-center justify-between px-4 md:px-8 xl:px-20 py-4">
-      <div className="flex items-center justify-center gap-4">
-        <img src={logo} alt="" className="w-11.5 h-11.5" />
-        <p className="text-2xl font-extrabold">
-          Skill <span className="text-primaria"> Map</span>
-        </p>
-      </div>
+      <Marca />
       <button
         ref={menuButtonRef}
         onClick={toggleMenu}
