@@ -6,7 +6,7 @@ function ProblemCard({ Icon, titulo, descricao }) {
           <Icon aria-hidden="true" />
         </div>
       )}
-      <h3 className="text-base md:text-lg font-bold text-black leading-tight">{titulo}</h3>
+      <h3 className="text-base md:text-lg font-extrabold text-black leading-tight">{titulo}</h3>
       <p className="text-sm md:text-base font-normal text-muted mt-2 leading-relaxed">
         {descricao}
       </p>
