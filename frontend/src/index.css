@@ -15,6 +15,14 @@
   --text-padrao: 16px;
 }
 
+html:has(#inicio) {
+  scroll-padding-top: 5rem;
+
+  @media (width >= 64rem) {
+    scroll-padding-top: 78px;
+  }
+}
+
 body {
   background-color: var(--color-fundo);
   color: var(--color-texto);
