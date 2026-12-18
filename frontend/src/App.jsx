@@ -1,7 +1,14 @@
 import LandingPage from './pages/LandingPage';
+import { Routes, Route } from 'react-router';
+import LoginPage from './pages/LoginPage';
 
 function App() {
-  return <LandingPage />;
+  return (
+    <Routes>
+      <Route path="/" element={<LandingPage />} />
+      <Route path="/login" element={<LoginPage />} />
+    </Routes>
+  );
 }
 
 export default App;
