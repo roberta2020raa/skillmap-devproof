@@ -11,7 +11,7 @@ function LoginPage() {
             Skill <span className="text-primaria">Map</span>
           </p>
         </div>
-        <h1 className="font-bold text-3xl ">Acesse sua conta</h1>
+        <h1 className="font-bold text-2xl sm:text-3xl text-center ">Acesse sua conta</h1>
         <p className="text-sm text-gray-400 text-center">
           Entre com o Google ou informe seu nome de usuário para acessar seu diagnóstico
           profissional.
@@ -27,8 +27,13 @@ function LoginPage() {
           Entrar com Google
         </button>
 
-        <div className="flex flex-row justify-center w-full gap-4 h-1 ">
+        {/* Divisor horizontal aqui */}
+        <div className="flex items-center w-full gap-4">
+          <div className="flex-1 h-px bg-zinc-700" />
+
           <span className="text-gray-400 text-sm">OU</span>
+
+          <div className="flex-1 h-px bg-zinc-700" />
         </div>
 
         <form className="flex flex-col w-full gap-2">
