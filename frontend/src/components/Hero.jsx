@@ -1,4 +1,5 @@
 import DiagnosticCard from './DiagnosticCard';
+import { Link } from 'react-router';
 
 function Hero() {
   return (
@@ -20,12 +21,12 @@ function Hero() {
           públicos no GitHub.
         </p>
         <div className="flex flex-col lg:flex-row  gap-4 mt-8">
-          <a
-            href="#"
+          <Link
+            to="/login"
             className=" bg-primaria text-black text-center font-extrabold text-sm px-4 py-4 rounded-xl cursor-pointer hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primaria focus-visible:ring-offset-4 focus-visible:ring-offset-fundo transition-all duration-200"
           >
             Iniciar minha análise
-          </a>
+          </Link>
           <a
             href="#diagnostico"
             className=" bg-texto text-black text-center font-extrabold text-sm px-4 py-4 rounded-xl cursor-pointer hover:opacity-80 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-fundo transition-all duration-200"
@@ -34,8 +35,7 @@ function Hero() {
           </a>
         </div>
         <p className="text-gray-400 text-sm font-normal mt-6 max-w-xl">
-          Sem cadastro nesta versão &middot; Somente repositórios públicos &middot; Nenhuma
-          conclusão sem evidências
+          Acesso demonstrativo · Somente repositórios públicos · Nenhuma conclusão sem evidências
         </p>
       </div>
 
