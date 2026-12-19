@@ -2,6 +2,7 @@ import LandingPage from './pages/LandingPage';
 import { Routes, Route } from 'react-router';
 import LoginPage from './pages/LoginPage';
 import { useState, useEffect } from 'react';
+import ProfilePage from './pages/ProfilePage';
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -23,6 +24,7 @@ function App() {
     <Routes>
       <Route path="/" element={<LandingPage theme={theme} toggleTheme={toggleTheme} />} />
       <Route path="/login" element={<LoginPage theme={theme} toggleTheme={toggleTheme} />} />
+      <Route path="/profile" element={<ProfilePage />} />
     </Routes>
   );
 }
