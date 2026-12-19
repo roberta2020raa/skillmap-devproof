@@ -30,7 +30,7 @@ function DiagnosticCard() {
       tabIndex={-1}
       role="region"
       aria-labelledby="titulo-diagnostico"
-      className="scroll-mt-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primaria bg-white text-black rounded-2xl lg:rounded-3xl w-full h-fit self-start lg:mt-18 p-3 sm:p-4 lg:p-6"
+      className="scroll-mt-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primaria bg-diagnostico text-black rounded-2xl lg:rounded-3xl w-full h-fit self-start lg:mt-18 p-3 sm:p-4 lg:p-6"
     >
       <div className="flex flex-row flex-wrap gap-2 justify-between items-center">
         <h2 id="titulo-diagnostico" className="font-extrabold text-lg lg:text-xl">
@@ -58,7 +58,9 @@ function DiagnosticCard() {
                 />
                 {nome}
               </p>
-              <span className={`rounded-full font-extrabold whitespace-nowrap shrink-0 text-xs px-3 py-1 ${variante.etiqueta}`}>
+              <span
+                className={`rounded-full font-extrabold whitespace-nowrap shrink-0 text-xs px-3 py-1 ${variante.etiqueta}`}
+              >
                 {variante.texto}
               </span>
             </li>

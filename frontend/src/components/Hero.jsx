@@ -23,18 +23,18 @@ function Hero() {
         <div className="flex flex-col lg:flex-row  gap-4 mt-8">
           <Link
             to="/login"
-            className=" bg-primaria text-black text-center font-extrabold text-sm px-4 py-4 rounded-xl cursor-pointer hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primaria focus-visible:ring-offset-4 focus-visible:ring-offset-fundo transition-all duration-200"
+            className=" bg-primaria text-fundo text-center font-extrabold text-sm px-4 py-4 rounded-xl cursor-pointer hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primaria focus-visible:ring-offset-4 focus-visible:ring-offset-fundo transition-all duration-200"
           >
             Iniciar minha análise
           </Link>
           <a
             href="#diagnostico"
-            className=" bg-texto text-black text-center font-extrabold text-sm px-4 py-4 rounded-xl cursor-pointer hover:opacity-80 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-fundo transition-all duration-200"
+            className=" bg-texto text-fundo text-center font-extrabold text-sm px-4 py-4 rounded-xl cursor-pointer hover:opacity-80 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primaria focus-visible:ring-offset-4 focus-visible:ring-offset-fundo transition-all duration-200"
           >
             Ver um diagnóstico de exemplo
           </a>
         </div>
-        <p className="text-gray-400 text-sm font-normal mt-6 max-w-xl">
+        <p className="text-muted text-sm font-normal mt-6 max-w-xl">
           Acesso demonstrativo · Somente repositórios públicos · Nenhuma conclusão sem evidências
         </p>
       </div>

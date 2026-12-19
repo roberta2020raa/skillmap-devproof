@@ -6,7 +6,7 @@ import HowItWorksSection from '../components/HowItWorksSection';
 import CtaSection from '../components/CtaSection';
 import Footer from '../components/Footer';
 
-function LandingPage() {
+function LandingPage({ theme, toggleTheme }) {
   return (
     <div
       id="inicio"
@@ -16,7 +16,7 @@ function LandingPage() {
           after:absolute after:top-140 after:-left-55 after:-z-10 after:size-130
           after:rounded-full after:bg-secundaria/10 after:pointer-events-none"
     >
-      <Cabecalho />
+      <Cabecalho theme={theme} toggleTheme={toggleTheme} />
       <main>
         <Hero />
         <ProblemSection />

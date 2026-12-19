@@ -31,13 +31,13 @@ function HowItWorksSection() {
   return (
     <section
       id="como-funciona"
-      className=" bg-gray-50 text-black px-4 py-12 md:px-8 md:py-16 xl:px-20 xl:py-20"
+      className=" bg-area-clara text-area-clara-texto px-4 py-12 md:px-8 md:py-16 xl:px-20 xl:py-20"
     >
       <div>
-        <h2 className="text-black text-2xl md:text-3xl xl:text-4xl font-extrabold max-w-3xl">
+        <h2 className="text-area-clara-texto text-2xl md:text-3xl xl:text-4xl font-extrabold max-w-3xl">
           Como funciona
         </h2>
-        <p className="text-sm md:text-base text-muted mt-2">
+        <p className="text-sm md:text-base text-area-clara-muted mt-2">
           Da meta ao plano de evolução em quatro passos.
         </p>
       </div>
