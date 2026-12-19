@@ -33,7 +33,8 @@ const agentes = [
     id: 3,
     Icon: Radar,
     titulo: 'SkillRadar',
-    descricao: 'Compara suas competências com os requisitos das vagas e indica o que estudar para se preparar.',
+    descricao:
+      'Compara suas competências com os requisitos das vagas e indica o que estudar para se preparar.',
     lista: [
       'Identifica os requisitos técnicos das vagas',
       'Compara requisitos com suas competências',
@@ -46,10 +47,10 @@ function AgentSection() {
   return (
     <section
       id="agentes"
-      className="bg-agentes text-black px-4 py-10 md:px-8 md:py-12 xl:px-20 xl:py-14"
+      className="bg-area-clara-dois text-black px-4 py-10 md:px-8 md:py-12 xl:px-20 xl:py-14"
     >
       <div>
-        <h2 className="text-2xl md:text-3xl xl:text-4xl font-extrabold max-w-3xl">
+        <h2 className="text-2xl md:text-3xl xl:text-4xl font-extrabold text-texto max-w-3xl">
           Três módulos inteligentes, uma jornada de evolução profissional.
         </h2>
         <p className="text-sm md:text-base text-slate-600 mt-2 max-w-4xl xl:max-w-5xl text-pretty">

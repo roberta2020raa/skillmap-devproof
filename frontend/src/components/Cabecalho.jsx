@@ -2,6 +2,7 @@ import Marca from './Marca';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
+import ThemeToggle from './ThemeToggle';
 
 const links = [
   { href: '#problema', label: 'O problema' },
@@ -9,7 +10,7 @@ const links = [
   { href: '#como-funciona', label: 'Como funciona' },
 ];
 
-function Cabecalho() {
+function Cabecalho({ theme, toggleTheme }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(() => window.scrollY > 0);
   const menuButtonRef = useRef(null);
@@ -72,21 +73,24 @@ function Cabecalho() {
       >
         <Marca />
       </a>
-      <button
-        ref={menuButtonRef}
-        onClick={toggleMenu}
-        type="button"
-        aria-label={isMenuOpen ? 'Fechar menu' : 'Abrir menu'}
-        aria-expanded={isMenuOpen}
-        aria-controls="navegacao-principal"
-        className="flex lg:hidden text-primaria p-3 rounded-lg cursor-pointer hover:bg-primaria/10 transition-colors focus-visible:outline-2 focus-visible:outline-primaria"
-      >
-        {isMenuOpen ? (
-          <X aria-hidden="true" className="w-6 h-6" />
-        ) : (
-          <Menu aria-hidden="true" className="w-6 h-6" />
-        )}
-      </button>
+      <div className="flex items-center gap-2 lg:hidden">
+        <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
+        <button
+          ref={menuButtonRef}
+          onClick={toggleMenu}
+          type="button"
+          aria-label={isMenuOpen ? 'Fechar menu' : 'Abrir menu'}
+          aria-expanded={isMenuOpen}
+          aria-controls="navegacao-principal"
+          className="flex lg:hidden text-primaria p-3 rounded-lg cursor-pointer hover:bg-primaria/10 transition-colors focus-visible:outline-2 focus-visible:outline-primaria"
+        >
+          {isMenuOpen ? (
+            <X aria-hidden="true" className="w-6 h-6" />
+          ) : (
+            <Menu aria-hidden="true" className="w-6 h-6" />
+          )}
+        </button>
+      </div>
       <div
         id="navegacao-principal"
         className={`${isMenuOpen ? 'flex' : 'hidden'} w-full flex-col gap-4 mt-4 bg-fundo p-4 rounded-xl max-lg:max-h-[calc(100dvh-6rem)] max-lg:overflow-y-auto lg:flex lg:w-auto lg:flex-row lg:items-center lg:justify-center lg:gap-10 lg:mt-0 lg:bg-transparent lg:p-0`}
@@ -106,6 +110,9 @@ function Cabecalho() {
             ))}
           </ul>
         </nav>
+        <div className="hidden lg:flex">
+          <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
+        </div>
         <Link
           to="/login"
           onClick={closeMenu}
